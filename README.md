@@ -29,7 +29,6 @@ Executar os desafios dos módulos 1 e 2 da Imersão AWS & IA, aplicando os conhe
 ## 📌 Observações
 
 > Este projeto está em andamento e será atualizado conforme a execução dos desafios.  
-> Por orientação jurídica, não será publicado no LinkedIn neste momento.
 
 ---
 
